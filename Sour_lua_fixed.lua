@@ -1,5 +1,5 @@
 -- ============================================================
---  Xinnz Hub  |  WindUI Edition
+--  Xinnz Hub  |  WindUI Editional
 -- ============================================================
 local WindUI = loadstring(game:HttpGet(
     "https://raw.githubusercontent.com/Footagesus/WindUI/main/dist/main.lua"
